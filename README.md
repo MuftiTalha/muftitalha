@@ -7,7 +7,9 @@
 *8+ years building high-converting web platforms, Shopify themes, WordPress systems, desktop & Android apps, and scalable paid-media growth engines.*
 
 [![Oud Al Meraj](https://img.shields.io/badge/Oud%20Al%20Meraj-oudalmeraj.pk-0f172a?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf)](https://oudalmeraj.pk)
-[![Luxodor](https://img.shields.io/badge/Luxodor-luxodor.uk-0f172a?style=for-the-badge&logo=shopify&logoColor=95BF47)](https://luxodor.uk)
+[![Oud Al Meraj Global](https://img.shields.io/badge/Global-oudalmeraj.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://oudalmeraj.com)
+[![Luxodor UK](https://img.shields.io/badge/Luxodor%20UK-luxodor.uk-0f172a?style=for-the-badge&logo=shopify&logoColor=95BF47)](https://luxodor.uk)
+[![Luxodor PK](https://img.shields.io/badge/Luxodor%20PK-luxodor.pk-0f172a?style=for-the-badge&logo=shopify&logoColor=95BF47)](https://luxodor.pk)
 [![ZeroLink](https://img.shields.io/badge/ZeroLink-Latest%20Release-0f172a?style=for-the-badge&logo=electron&logoColor=38bdf8)](https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest)
 [![Location](https://img.shields.io/badge/Pakistan-0f172a?style=for-the-badge&logo=pinboard&logoColor=f59e0b)](#)
 
@@ -23,7 +25,7 @@ With **8+ years of hands-on experience**, I bridge **software engineering** and 
 - **Desktop & Mobile Apps:** Cross-platform **Desktop software (Electron / TypeScript)** and **native Android apps (Java / Android SDK)**.
 - **AI & Browser Automation:** Intelligent workflows, CDP automation, RPA engines, and privacy-first multi-profile systems.
 - **Digital Media & Paid Ads:** **Digital & Social Media Strategist**, **Meta Ads (Facebook / Instagram)** & **TikTok Ads** performance marketing specialist.
-- **Brands & Ventures:** **[Oud Al Meraj](https://oudalmeraj.pk)** · **[Luxodor](https://luxodor.uk)** · **[ZeroLink](https://github.com/MuftiTalha/ZeroLink-Releases)**.
+- **Brands & Ventures:** **[Oud Al Meraj](https://oudalmeraj.pk)** ([.com](https://oudalmeraj.com)) · **[Luxodor](https://luxodor.uk)** ([.pk](https://luxodor.pk)) · **[ZeroLink](https://github.com/MuftiTalha/ZeroLink-Releases)**.
 
 ---
 
@@ -74,8 +76,10 @@ With **8+ years of hands-on experience**, I bridge **software engineering** and 
 
 ### Links & Brands
 
-- **Oud Al Meraj:** [https://oudalmeraj.pk](https://oudalmeraj.pk)
-- **Luxodor UK:** [https://luxodor.uk](https://luxodor.uk)
+- **Oud Al Meraj (PK):** [https://oudalmeraj.pk](https://oudalmeraj.pk)
+- **Oud Al Meraj (Global):** [https://oudalmeraj.com](https://oudalmeraj.com)
+- **Luxodor (UK):** [https://luxodor.uk](https://luxodor.uk)
+- **Luxodor (PK):** [https://luxodor.pk](https://luxodor.pk)
 - **ZeroLink Software:** [https://github.com/MuftiTalha/ZeroLink-Releases](https://github.com/MuftiTalha/ZeroLink-Releases)
 
 ---
