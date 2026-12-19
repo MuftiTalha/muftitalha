@@ -58,21 +58,32 @@ With **8+ years of hands-on experience**, I bridge **software engineering** and 
 ### Tech Stack
 
 <p>
+  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PHP-0f172a?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
   <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Electron-0f172a?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" />
   <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
   <img src="https://img.shields.io/badge/Shopify-0f172a?style=flat-square&logo=shopify&logoColor=95BF47" alt="Shopify" />
   <img src="https://img.shields.io/badge/WordPress-0f172a?style=flat-square&logo=wordpress&logoColor=21759B" alt="WordPress" />
   <img src="https://img.shields.io/badge/Android-0f172a?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
   <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
   <img src="https://img.shields.io/badge/Meta_Ads-0f172a?style=flat-square&logo=meta&logoColor=0467DF" alt="Meta Ads" />
   <img src="https://img.shields.io/badge/TikTok_Ads-0f172a?style=flat-square&logo=tiktok&logoColor=ffffff" alt="TikTok Ads" />
 </p>
 
 ---
+
+### Contact & Collaboration
+
+<p>
+  <a href="https://wa.me/923339209300"><img src="https://img.shields.io/badge/WhatsApp-+92%20333%209209300-0f172a?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /></a>
+  <a href="mailto:Talhahmufti@gmail.com"><img src="https://img.shields.io/badge/Email-Talhahmufti%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>
 
 ### Links & Brands
 
