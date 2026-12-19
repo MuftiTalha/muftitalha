@@ -2,12 +2,13 @@
 
 # Mufti Talha Ludhianvi
 
-**Software Engineer · AI Automation Specialist · Founder @ Oud Al Meraj**
+**Software Engineer · AI Automation & Digital Growth Expert · Founder @ Oud Al Meraj**
 
-*Building privacy-first desktop software, intelligent automation systems, and production-grade web tools.*
+*8+ years building high-converting web platforms, Shopify themes, WordPress systems, desktop & Android apps, and scalable paid-media growth engines.*
 
-[![Website](https://img.shields.io/badge/Website-oudalmeraj.pk-0f172a?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf)](https://oudalmeraj.pk)
-[![Flagship Product](https://img.shields.io/badge/ZeroLink-Latest%20Release-0f172a?style=for-the-badge&logo=electron&logoColor=38bdf8)](https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest)
+[![Oud Al Meraj](https://img.shields.io/badge/Oud%20Al%20Meraj-oudalmeraj.pk-0f172a?style=for-the-badge&logo=googlechrome&logoColor=2dd4bf)](https://oudalmeraj.pk)
+[![Luxodor](https://img.shields.io/badge/Luxodor-luxodor.uk-0f172a?style=for-the-badge&logo=shopify&logoColor=95BF47)](https://luxodor.uk)
+[![ZeroLink](https://img.shields.io/badge/ZeroLink-Latest%20Release-0f172a?style=for-the-badge&logo=electron&logoColor=38bdf8)](https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest)
 [![Location](https://img.shields.io/badge/Pakistan-0f172a?style=for-the-badge&logo=pinboard&logoColor=f59e0b)](#)
 
 </div>
@@ -16,11 +17,13 @@
 
 ### About Me
 
-I design and engineer reliable, real-world software — from **anti-detect browser engines** and **mobile proxy infrastructure** to **AI-powered workflows** and **full-stack business applications**.
+With **8+ years of hands-on experience**, I bridge **software engineering** and **digital growth** — building fast eCommerce storefronts, custom desktop/Android applications, AI-powered automation workflows, and high-ROAS advertising funnels.
 
-- **Flagship Project:** **[ZeroLink](https://github.com/MuftiTalha/ZeroLink-Releases)** — *"Zero cross-account linking."* An Electron + React + TypeScript multi-profile browser manager featuring isolated device fingerprints, WebGPU/Worker/Font consistency, USB & Hotspot mobile phone proxies, CDP automation, encrypted `.zlbak` backups, and Ed25519 licensing.
-- **Core Focus:** AI Agents & Automation · Desktop Engineering (Electron) · Browser Internals & CDP · Android Systems · Full-Stack TypeScript.
-- **Organization:** Founder at **[Oud Al Meraj](https://oudalmeraj.pk)**.
+- **Web & eCommerce Engineering:** Custom **Shopify Theme Builder**, **WordPress / WooCommerce Expert**, full-stack website development & conversion optimization.
+- **Desktop & Mobile Apps:** Cross-platform **Desktop software (Electron / TypeScript)** and **native Android apps (Java / Android SDK)**.
+- **AI & Browser Automation:** Intelligent workflows, CDP automation, RPA engines, and privacy-first multi-profile systems.
+- **Digital Media & Paid Ads:** **Digital & Social Media Strategist**, **Meta Ads (Facebook / Instagram)** & **TikTok Ads** performance marketing specialist.
+- **Brands & Ventures:** **[Oud Al Meraj](https://oudalmeraj.pk)** · **[Luxodor](https://luxodor.uk)** · **[ZeroLink](https://github.com/MuftiTalha/ZeroLink-Releases)**.
 
 ---
 
@@ -30,11 +33,23 @@ I design and engineer reliable, real-world software — from **anti-detect brows
   <tr>
     <td>
       <strong>ZeroLink — Anti-Detect Multi-Profile Browser Manager</strong><br/>
-      Isolated Chromium profiles with unique Canvas, WebGL, WebGPU, Audio, Fonts, Client Hints &amp; Web Worker consistency, mobile phone proxy integration (USB ADB + No-ADB Hotspot), Run-with-Sync mirroring, No-Code RPA workflows, encrypted AES-256-GCM backups, and offline Ed25519 license activation.<br/><br/>
+      <em>"Zero cross-account linking."</em> Isolated Chromium profiles with unique Canvas, WebGL, WebGPU, Audio, Fonts, Client Hints &amp; Web Worker consistency, mobile phone proxy integration (USB ADB + No-ADB Hotspot), Run-with-Sync mirroring, No-Code RPA workflows, encrypted AES-256-GCM backups, and offline Ed25519 licensing.<br/><br/>
       <a href="https://github.com/MuftiTalha/ZeroLink-Releases/releases/latest"><strong>Download Latest Windows Release →</strong></a>
     </td>
   </tr>
 </table>
+
+---
+
+### Core Expertise
+
+| Domain | Focus Areas |
+|---|---|
+| **Web Development (8+ yrs)** | Custom Websites, Performance Optimization, UI/UX, Full-Stack TypeScript |
+| **eCommerce Platforms** | **Shopify** (Custom Theme Builder, Liquid, CRO) & **WordPress** (WooCommerce, Custom Themes) |
+| **Desktop & Android Apps** | Electron Desktop Apps, Native Android SDK, REST APIs, SQLite, Offline Licensing |
+| **AI & Automation** | AI Workflows, Browser/CDP Automation, RPA Systems, Multi-Profile Isolation |
+| **Digital Media & Ads** | Social Media Growth, **Meta Ads**, **TikTok Ads**, Creative Testing & Scaling |
 
 ---
 
@@ -45,18 +60,23 @@ I design and engineer reliable, real-world software — from **anti-detect brows
   <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Electron-0f172a?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" />
   <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Shopify-0f172a?style=flat-square&logo=shopify&logoColor=95BF47" alt="Shopify" />
+  <img src="https://img.shields.io/badge/WordPress-0f172a?style=flat-square&logo=wordpress&logoColor=21759B" alt="WordPress" />
   <img src="https://img.shields.io/badge/Android-0f172a?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0f172a?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Meta_Ads-0f172a?style=flat-square&logo=meta&logoColor=0467DF" alt="Meta Ads" />
+  <img src="https://img.shields.io/badge/TikTok_Ads-0f172a?style=flat-square&logo=tiktok&logoColor=ffffff" alt="TikTok Ads" />
 </p>
 
-### What I Build
+---
 
-- **AI & Automation:** LLM-assisted developer tools, autonomous workflows, CDP browser automation, and RPA engines.
-- **Desktop Software:** Cross-platform Electron apps, custom 3D glass UI systems, encrypted storage, and auto-updaters.
-- **Networking & Privacy:** Proxy relays, ADB/USB mobile tunneling, DNS/WebRTC isolation, and fingerprint consistency auditing.
+### Links & Brands
+
+- **Oud Al Meraj:** [https://oudalmeraj.pk](https://oudalmeraj.pk)
+- **Luxodor UK:** [https://luxodor.uk](https://luxodor.uk)
+- **ZeroLink Software:** [https://github.com/MuftiTalha/ZeroLink-Releases](https://github.com/MuftiTalha/ZeroLink-Releases)
 
 ---
 
